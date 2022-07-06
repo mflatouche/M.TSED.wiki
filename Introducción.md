@@ -24,4 +24,21 @@ En este módulo aprenderás el origen de algunas ecuaciones de estimación del p
 
 |Tema|Descripción|
 |---|---|
+|Transporte por arrastre| Ecuaciones: Meyer-Peter and Müller (MPM) y Wilcock and Crowe. Ejemplos|
+|Transporte por suspensión| Ecuaciones: |
+|Transporte total| Ecuaciones: Ackers and White, Engelund-Hansen, Laursen-Copeland, Toffaleti, MPM-Toffaleti y Yang|
+
+## Módulo 3. Modelo de transporte de sedimentos en HEC-RAS 1D
+En este último módulo crearás un modelo de transporte de sedimentos para el caso de estudio presentado.
+
+|Tema|Descripción|
+|---|---|
+|Funcionamiento del modelo de HEC-RAS 1D| Explicación de las ecuaciones básicas que utiliza HEC-RAS para realizar el cálculo del transporte de sedimentos.|
+|Presentación caso de estudio| Contexto general del proyecto que se va a realizar.|
+|Información de campo| Información de campo necesaria para construir el modelo de transporte de sedimentos en 1D.|
+|Datos del modelo. Archivo de geometría| Generación del archivo de geometría del modelo.|
+|Datos del modelo. Archivo de caudal| Generación del archivo de caudal del modelo. Diferencias entre modelación con flujo "quasi-unsteady" y flujo "unsteady". Computational increment.|
+|Datos del modelo. Archivo de sedimentos| Generación del archivo de sedimentos del modelo. Consideraciones. Bed Change Options.|
+|Crear plan de transporte de sedimentos| Definir un plan de transporte de sedimentos y ejecutarlo. Opciones de cálculo. Sediment Output Options.|
+|Visualización e interpretación de resultados| Opciones de visualización de resultados. Time series, cross sections, profiles.|
 
