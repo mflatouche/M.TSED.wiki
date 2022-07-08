@@ -4,10 +4,9 @@
 <br>Transporte de sedimentos by mlatouchefacenda@gmail.com<br>  
 </div>
 
-# Introducción
-En este curso aprenderás a modelar transporte de sedimentos en cauces en una dimensión utilizando la herramienta HEC-RAS. El curso está divido en tres secciones: en la sección 1 aprenderás los conceptos básicos para entender los procesos y factores que afectan el transporte de sedimentos en un cauce aluvial, en la sección 2 se presentan algunas ecuaciones para el cálculo del potencial de transporte de sedimentos y ejemplos de cómo utilizarlas, y en la sección 3 aprenderás a utilizar la herramienta HEC-RAS para el transporte de sedimentos en 1D aplicado a un caso de estudio.
+<br>En este curso aprenderás a modelar transporte de sedimentos en cauces en una dimensión utilizando la herramienta HEC-RAS. El curso está divido en tres secciones: en la sección 1 aprenderás los conceptos básicos para entender los procesos y factores que afectan el transporte de sedimentos en un cauce aluvial, en la sección 2 se presentan algunas ecuaciones para el cálculo del potencial de transporte de sedimentos y ejemplos de cómo utilizarlas, y en la sección 3 aprenderás a utilizar la herramienta HEC-RAS para el transporte de sedimentos en 1D aplicado a un caso de estudio.
 
-## Requerimientos
+### Requerimientos
 * [HEC-RAS 6.2](https://www.hec.usace.army.mil/software/hec-ras/download.aspx)
 
 # Sección 1 - Definiciones básicas
