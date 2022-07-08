@@ -14,7 +14,7 @@ En este módulo aprenderás los conceptos básicos para entender los procesos y 
 |Tema|Descripción|
 |----|----|
 |Clasificación de ríos y cauces| Clasificación de los cauces y los patrones de cauce con base en los criterios de Schumm.|
-|Transporte de sedimentos| Clasificación del transporte de sedimentos según el origen del material y el modo de transporte. Terminología del transporte de sedimentos.|
+|[Transporte de sedimentos](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_TransporteDeSedimentos)| Clasificación del transporte de sedimentos según el origen del material y el modo de transporte. Terminología del transporte de sedimentos.|
 |Potencia de la corriente| Definición y usos|
 |Predicción sobre la respuesta general de un río al cambio| Estimaciones cualitativas. Explicación de las relaciones generales. Analogía de la balanza de Lane. Ejemplo|
 |Movimiento incipiente| Estudio del movimiento incipiente. Aproximación de esfuerzos cortantes de Shields.|
