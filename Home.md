@@ -2,8 +2,8 @@ M.TSED
 Curso básico de Transporte de Sedimentos en HEC-RAS 1D
 
 <div align="center">
-<br><b>Curso básico de Transporte de Sedimentos en HEC-RAS 1D </b>
-<br>Long-term water balance by r.cfdtools@gmail.com<br>  
+<br><b>Curso básico de transporte de sedimentos en HEC-RAS 1D </b>
+<br>Transporte de sedimentos by mlatouchefacenda@gmail.com<br>  
 </div>
 
 # Introducción
