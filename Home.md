@@ -6,7 +6,7 @@
 
 <br>En este curso aprenderás a modelar transporte de sedimentos en cauces en una dimensión utilizando la herramienta HEC-RAS. El curso está divido en tres secciones: en la sección 1 aprenderás los conceptos básicos para entender los procesos y factores que afectan el transporte de sedimentos en un cauce aluvial, en la sección 2 se presentan algunas ecuaciones para el cálculo del potencial de transporte de sedimentos y ejemplos de cómo utilizarlas, y en la sección 3 aprenderás a utilizar la herramienta HEC-RAS para el transporte de sedimentos en 1D aplicado a un caso de estudio.
 
-# Sección 1 - Definiciones básicas
+## Sección 1 - Definiciones básicas
 En este módulo aprenderás los conceptos básicos para entender los procesos y factores que afectan el transporte de sedimentos en un cauce aluvial.
 
 |Tema|Descripción|
@@ -18,7 +18,7 @@ En este módulo aprenderás los conceptos básicos para entender los procesos y 
 |Movimiento incipiente| Estudio del movimiento incipiente. Aproximación de esfuerzos cortantes de Shields.|
 |Acorazamiento| Explicación del proceso de acorazamiento de un lecho.|
 
-# Sección 2 - Cálculo del potencial de transporte de sedimentos
+## Sección 2 - Cálculo del potencial de transporte de sedimentos
 En este módulo aprenderás el origen de algunas ecuaciones de estimación del potencial de transporte de sedimentos y cómo utilizarlas.
 
 |Tema|Descripción|
@@ -27,7 +27,7 @@ En este módulo aprenderás el origen de algunas ecuaciones de estimación del p
 |Transporte por suspensión| Ecuaciones: |
 |Transporte total| Ecuaciones: Ackers and White, Engelund-Hansen, Laursen-Copeland, Toffaleti, MPM-Toffaleti y Yang|
 
-# Sección 3 - Modelo de transporte de sedimentos en HEC-RAS 1D
+## Sección 3 - Modelo de transporte de sedimentos en HEC-RAS 1D
 En este último módulo crearás un modelo de transporte de sedimentos para el caso de estudio presentado.
 
 |Tema|Descripción|
@@ -41,5 +41,5 @@ En este último módulo crearás un modelo de transporte de sedimentos para el c
 |Crear plan de transporte de sedimentos| Definir un plan de transporte de sedimentos y ejecutarlo. Opciones de cálculo. Sediment Output Options.|
 |Visualización e interpretación de resultados| Opciones de visualización de resultados. Time series, cross sections, profiles.|
 
-# Enlaces de interés
+## Enlaces de interés
 * [HEC-RAS 6.2](https://www.hec.usace.army.mil/software/hec-ras/download.aspx)
