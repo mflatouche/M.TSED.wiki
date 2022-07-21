@@ -33,6 +33,8 @@ En este módulo aprenderás el origen de algunas ecuaciones de estimación del p
 ## Sección 3 - Modelo de transporte de sedimentos en HEC-RAS 1D
 En este módulo aprenderás el funcionamiento del software HECRAS para transporte de sedimentos en 1D y cómo utilizarlo para tus proyectos.
 
+| Tema | Descripción |
+|---|---|
 | Funcionamiento del modelo de HEC-RAS 1D | Explicación de las ecuaciones básicas que utiliza HEC-RAS para realizar el cálculo del transporte de sedimentos. |
 | Información de campo | Información de campo necesaria para construir el modelo de transporte de sedimentos en 1D. |
 | Datos del modelo. Archivo de geometría | Generación del archivo de geometría del modelo. |
@@ -44,6 +46,8 @@ En este módulo aprenderás el funcionamiento del software HECRAS para transport
 ## Sección 4 - Ejemplo práctico. Modelo de transporte de sedimentos en HEC-RAS 1D
 En este último módulo crearás un modelo de transporte de sedimentos para el caso de estudio presentado.
 
+| Tema | Descripción |
+|---|---|
 | Presentación caso de estudio | Contexto general del proyecto que se va a realizar. |
 | Datos del modelo. Archivo de geometría | Cargar el archivo de geometría del modelo. |
 | Datos del modelo. Archivo de caudal | Generación del archivo de caudal del modelo con flujo "quasi-unsteady" |
