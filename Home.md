@@ -26,7 +26,7 @@ En este módulo aprenderás el origen de algunas ecuaciones de estimación del p
 
 | Tema | Descripción |
 |---|---|
-| Cuantificación del potencial de transporte de sedimentos | Estudio y transporte sólido requerido. Distribución de velocidades y perfil de concentraciones. Datos necesarios. Parámetros de interés. |
+| [Cuantificación del potencial de transporte de sedimentos](https://github.com/mflatouche/M.TSED/tree/main/Section02/2_PotencialTransporteSedimentos) | Estudio y transporte sólido requerido. Distribución de velocidades y perfil de concentraciones. Datos necesarios. Parámetros de interés. |
 | Transporte por arrastre | Ecuaciones: Shields, Meyer-Peter and Müller (MPM) y Wilcock and Crowe. Ejemplos |
 | Transporte por suspensión | Ecuaciones: |
 | Transporte total | Ecuaciones: Ackers and White, Engelund-Hansen, Laursen-Copeland, Toffaleti, MPM-Toffaleti y Yang |
