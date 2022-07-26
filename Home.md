@@ -24,11 +24,12 @@ En este módulo aprenderás los conceptos básicos para entender los procesos y 
 ## Sección 2 - Cálculo del potencial de transporte de sedimentos
 En este módulo aprenderás el origen de algunas ecuaciones de estimación del potencial de transporte de sedimentos y cómo utilizarlas.
 
-|Tema|Descripción|
-|----|----|
-|Transporte por arrastre| Ecuaciones: Meyer-Peter and Müller (MPM) y Wilcock and Crowe. Ejemplos|
-|Transporte por suspensión| Ecuaciones: |
-|Transporte total| Ecuaciones: Ackers and White, Engelund-Hansen, Laursen-Copeland, Toffaleti, MPM-Toffaleti y Yang|
+| Tema | Descripción |
+|---|---|
+| Cuantificación del potencial de transporte de sedimentos | Estudio y transporte sólido requerido. Distribución de velocidades y perfil de concentraciones. Datos necesarios. Parámetros de interés. |
+| Transporte por arrastre | Ecuaciones: Shields, Meyer-Peter and Müller (MPM) y Wilcock and Crowe. Ejemplos |
+| Transporte por suspensión | Ecuaciones: |
+| Transporte total | Ecuaciones: Ackers and White, Engelund-Hansen, Laursen-Copeland, Toffaleti, MPM-Toffaleti y Yang |
 
 ## Sección 3 - Modelo de transporte de sedimentos en HEC-RAS 1D
 En este módulo aprenderás el funcionamiento del software HECRAS para transporte de sedimentos en 1D y cómo utilizarlo para tus proyectos.
