@@ -17,7 +17,7 @@ En este módulo aprenderás los conceptos básicos para entender los procesos y 
 |[Transporte de sedimentos](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_TransporteDeSedimentos)| Clasificación del transporte de sedimentos según el origen del material y el modo de transporte. Terminología del transporte de sedimentos.|
 |[Potencia de la corriente](https://github.com/mflatouche/M.TSED/blob/main/Section01/1_Potencia)| Definición y usos|
 |[Movimiento incipiente](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_MovimientoIncipiente)| Estudio del movimiento incipiente. Aproximación de esfuerzos cortantes de Shields.|
-|Acorazamiento| Explicación del proceso de acorazamiento de un lecho.|
+|[Acorazamiento](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_Acorazamiento)| Explicación del proceso de acorazamiento de un lecho.|
 |Predicción sobre la respuesta general de un río al cambio| Estimaciones cualitativas. Explicación de las relaciones generales. Analogía de la balanza de Lane. Ejemplo|
 
 
