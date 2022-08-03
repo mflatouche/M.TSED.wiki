@@ -13,12 +13,16 @@ En este módulo aprenderás los conceptos básicos para entender los procesos y 
 
 |Tema|Descripción|
 |----|----|
-|Clasificación de ríos y cauces| Clasificación de los cauces y los patrones de cauce con base en los criterios de Schumm.|
-|[Transporte de sedimentos](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_TransporteDeSedimentos)| Clasificación del transporte de sedimentos según el origen del material y el modo de transporte. Terminología del transporte de sedimentos.|
-|[Potencia de la corriente](https://github.com/mflatouche/M.TSED/blob/main/Section01/1_Potencia)| Definición y usos|
-|[Movimiento incipiente](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_MovimientoIncipiente)| Estudio del movimiento incipiente. Aproximación de esfuerzos cortantes de Shields.|
-|[Acorazamiento](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_Acorazamiento)| Explicación del proceso de acorazamiento de un lecho.|
-|[Predicción sobre la respuesta general de un río al cambio](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_Lane)| Estimaciones cualitativas. Explicación de las relaciones generales. Analogía de la balanza de Lane. Ejemplo|
+| Tema | Descripción |
+|---|---|
+| Clasificación de ríos y cauces | Clasificación de los cauces y los patrones de cauce con base en los criterios de Schumm. |
+| [Transporte de sedimentos](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_TransporteDeSedimentos) | Clasificación del transporte de sedimentos según el origen del material y el modo de transporte. Terminología del transporte de sedimentos. |
+| [Potencia de la corriente](https://github.com/mflatouche/M.TSED/blob/main/Section01/1_Potencia) | Definición y usos. |
+| [Movimiento incipiente](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_MovimientoIncipiente) | Estudio del movimiento incipiente. Aproximación de esfuerzos cortantes de Shields. Ejemplo. |
+| [Acorazamiento](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_Acorazamiento) | Explicación del proceso de acorazamiento de un lecho. |
+| Caudal sólido en suspensión | Distribución de velocidades y concentración de sedimentos en suspensión en un canal. |
+| [Predicción sobre la respuesta general de un río al cambio](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_Lane) | Estimaciones cualitativas. Explicación de las relaciones generales. Analogía de la balanza de Lane. Ejemplo. |
+| Ecuación de continuidad de sedimentos | Ecuación de Exner. |
 
 
 ## Sección 2 - Cálculo del potencial de transporte de sedimentos
