@@ -13,8 +13,6 @@ En este módulo aprenderás los conceptos básicos para entender los procesos y 
 
 |Tema|Descripción|
 |----|----|
-| Tema | Descripción |
-|---|---|
 | Clasificación de ríos y cauces | Clasificación de los cauces y los patrones de cauce con base en los criterios de Schumm. |
 | [Transporte de sedimentos](https://github.com/mflatouche/M.TSED/tree/main/Section01/1_TransporteDeSedimentos) | Clasificación del transporte de sedimentos según el origen del material y el modo de transporte. Terminología del transporte de sedimentos. |
 | [Potencia de la corriente](https://github.com/mflatouche/M.TSED/blob/main/Section01/1_Potencia) | Definición y usos. |
