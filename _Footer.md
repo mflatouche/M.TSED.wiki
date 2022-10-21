@@ -1,5 +1,5 @@
 ### Licencia, cláusulas y condiciones de uso
-M.TSED es de uso libre para fines académicos, conoce nuestra [licencia, cláusulas, condiciones de uso](https://github.com/mflatouche/M.TSED/wiki/License) y como referenciar los contenidos publicados en este repositorio.
+M.TSED es de uso libre para fines académicos, conoce nuestra [licencia, cláusulas, condiciones de uso](../../License) y como referenciar los contenidos publicados en este repositorio.
 
 ### wiki & listado de actividades disponibles
 Encuentra el índice de todas las actividades, scripts, herramientas, cláusulas, condiciones de uso y como colaborar con M.TSED, en la sección [wiki](https://github.com/mflatouche/M.TSED/wiki) de este repositorio.
