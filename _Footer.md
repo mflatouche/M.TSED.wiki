@@ -1,9 +1,6 @@
 ### Licencia, cláusulas y condiciones de uso
 M.TSED es de uso libre para fines académicos, conoce nuestra [licencia, cláusulas, condiciones de uso](../blob/main/LICENSE.md) y como referenciar los contenidos publicados en este repositorio.
 
-### wiki & listado de actividades disponibles
-Encuentra el índice de todas las actividades, scripts, herramientas, cláusulas, condiciones de uso y como colaborar con M.TSED, en la sección [wiki](https://github.com/mflatouche/M.TSED/wiki) de este repositorio.
-
 ### Clonación
 Para compatibilidad completa de las rutas utilizadas en los scripts y herramientas de M.TSED, en Microsoft Windows clonar y/o descomprimir en D:\M.TSED. Enlace para clonación https://github.com/mflatouche/M.TSED.git.
 
